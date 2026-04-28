@@ -1,0 +1,34 @@
+[
+  {
+    "product_id": 1,
+    "product_name": "Baby Stroller",
+    "reviews": [
+      {
+        "rating": 5,
+        "review_en": "Very lightweight and easy to fold",
+        "review_ar": "خفيفة وسهلة الطي"
+      },
+      {
+        "rating": 4,
+        "review_en": "Good but wheels could be better",
+        "review_ar": "جيدة لكن العجلات تحتاج تحسين"
+      }
+    ]
+  },
+  {
+    "product_id": 2,
+    "product_name": "Baby Monitor",
+    "reviews": [
+      {
+        "rating": 5,
+        "review_en": "Clear video and helpful",
+        "review_ar": "صورة واضحة ومفيدة"
+      },
+      {
+        "rating": 2,
+        "review_en": "Sometimes disconnects",
+        "review_ar": "ينقطع الاتصال أحيانًا"
+      }
+    ]
+  }
+]

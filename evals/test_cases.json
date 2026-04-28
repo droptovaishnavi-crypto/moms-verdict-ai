@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Positive reviews",
+    "input": {
+      "product_name": "Stroller",
+      "reviews": [
+        {"rating": 5, "review_en": "Very good", "review_ar": "ممتاز"},
+        {"rating": 4, "review_en": "Nice", "review_ar": "جيد"}
+      ]
+    }
+  },
+  {
+    "name": "Mixed reviews",
+    "input": {
+      "product_name": "Monitor",
+      "reviews": [
+        {"rating": 5, "review_en": "Great quality", "review_ar": "جودة ممتازة"},
+        {"rating": 2, "review_en": "Bad connection", "review_ar": "اتصال سيء"}
+      ]
+    }
+  },
+  {
+    "name": "Negative reviews",
+    "input": {
+      "product_name": "Bottle",
+      "reviews": [
+        {"rating": 1, "review_en": "Very bad", "review_ar": "سيء جدًا"},
+        {"rating": 2, "review_en": "Not useful", "review_ar": "غير مفيد"}
+      ]
+    }
+  },
+  {
+    "name": "No reviews",
+    "input": {
+      "product_name": "Empty",
+      "reviews": []
+    }
+  },
+  {
+    "name": "Single review",
+    "input": {
+      "product_name": "One review",
+      "reviews": [
+        {"rating": 5, "review_en": "Good", "review_ar": "جيد"}
+      ]
+    }
+  }
+]
